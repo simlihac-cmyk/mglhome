@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+  <rect width="1200" height="900" fill="#F8F9FA"/>
+  <rect x="110" y="200" width="980" height="420" rx="36" fill="#FFFFFF" stroke="#D5DDE4" stroke-width="8"/>
+  <rect x="180" y="278" width="220" height="120" rx="20" fill="#E7EDF2"/>
+  <rect x="444" y="278" width="160" height="190" rx="20" fill="#E7EDF2"/>
+  <rect x="650" y="278" width="320" height="92" rx="20" fill="#E7EDF2"/>
+  <rect x="650" y="404" width="190" height="116" rx="20" fill="#E7EDF2"/>
+  <rect x="870" y="404" width="100" height="116" rx="20" fill="#A41034" opacity=".14"/>
+  <path d="M180 580H1020" stroke="#2C3E50" stroke-width="10" stroke-linecap="round" opacity=".65"/>
+  <text x="600" y="784" text-anchor="middle" font-family="Georgia, serif" font-size="44" fill="#2C3E50">Laboratory Space Placeholder</text>
+</svg>
+

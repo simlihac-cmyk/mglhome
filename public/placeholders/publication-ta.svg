@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420">
+  <rect width="640" height="420" rx="28" fill="#F8F9FA"/>
+  <rect x="144" y="144" width="124" height="132" rx="22" fill="#A41034" opacity=".82"/>
+  <rect x="372" y="144" width="124" height="132" rx="22" fill="#2C3E50" opacity=".86"/>
+  <path d="M268 210H372" stroke="#2C3E50" stroke-width="10" stroke-dasharray="14 16" opacity=".4"/>
+  <text x="206" y="222" text-anchor="middle" font-family="Georgia, serif" font-size="24" fill="#FFFFFF">Toxin</text>
+  <text x="434" y="222" text-anchor="middle" font-family="Georgia, serif" font-size="24" fill="#FFFFFF">Antitoxin</text>
+  <text x="320" y="374" text-anchor="middle" font-family="Georgia, serif" font-size="28" fill="#2C3E50">TA System Placeholder Figure</text>
+</svg>

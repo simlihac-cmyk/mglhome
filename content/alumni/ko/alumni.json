@@ -1,0 +1,47 @@
+{
+  "groups": [
+    {
+      "id": "doctoral-graduates",
+      "label": "박사졸업",
+      "items": [
+        {
+          "name": "한윤탁",
+          "outcome": "박사졸업",
+          "year": "[공식 교수소개 페이지에 연도 미기재]",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "masters-graduates",
+      "label": "석사졸업",
+      "items": [
+        {
+          "name": "송형근",
+          "outcome": "석사졸업",
+          "year": "[공식 교수소개 페이지에 연도 미기재]",
+          "placeholder": false
+        },
+        {
+          "name": "안아림",
+          "outcome": "석사졸업",
+          "year": "[공식 교수소개 페이지에 연도 미기재]",
+          "placeholder": false
+        },
+        {
+          "name": "정경화",
+          "outcome": "석사졸업",
+          "year": "[공식 교수소개 페이지에 연도 미기재]",
+          "placeholder": false
+        },
+        {
+          "name": "장석원",
+          "outcome": "석사졸업",
+          "year": "[공식 교수소개 페이지에 연도 미기재]",
+          "placeholder": false
+        }
+      ]
+    }
+  ]
+}
+

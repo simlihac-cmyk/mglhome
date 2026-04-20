@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="28" fill="#FCFBFA"/>
+  <path d="M24 76C36 52 48 46 62 62C73 74 85 76 98 58" fill="none" stroke="#A41034" stroke-width="6" stroke-linecap="round"/>
+  <path d="M26 48C36 64 50 68 62 56C74 44 88 42 102 58" fill="none" stroke="#2C3E50" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+  <circle cx="32" cy="48" r="6" fill="#A41034"/>
+  <circle cx="62" cy="56" r="8" fill="#2C3E50"/>
+  <circle cx="95" cy="58" r="7" fill="#A41034"/>
+  <text x="64" y="108" text-anchor="middle" font-family="Georgia, serif" font-size="26" fill="#2C3E50">MGL</text>
+</svg>

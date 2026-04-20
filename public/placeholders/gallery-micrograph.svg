@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+  <rect width="1200" height="900" fill="#F8F9FA"/>
+  <g fill="none" stroke="#A41034" stroke-width="10" opacity=".75">
+    <circle cx="320" cy="280" r="120"/>
+    <circle cx="640" cy="360" r="92"/>
+    <circle cx="890" cy="260" r="148"/>
+    <circle cx="430" cy="620" r="132"/>
+    <circle cx="770" cy="620" r="118"/>
+  </g>
+  <g fill="#2C3E50" opacity=".18">
+    <circle cx="260" cy="246" r="22"/>
+    <circle cx="668" cy="394" r="18"/>
+    <circle cx="948" cy="318" r="26"/>
+    <circle cx="490" cy="670" r="22"/>
+    <circle cx="822" cy="548" r="16"/>
+  </g>
+  <text x="600" y="830" text-anchor="middle" font-family="Georgia, serif" font-size="44" fill="#2C3E50">Microscopy Placeholder</text>
+</svg>
+

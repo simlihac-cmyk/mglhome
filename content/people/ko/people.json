@@ -1,0 +1,128 @@
+{
+  "pi": {
+    "name": "이은진 교수",
+    "title": "Professor",
+    "summary": "이은진 교수는 고려대학교 생명과학부 교수입니다. 서울대학교 미생물학과에서 학사와 석사를, 서울대학교 생명과학부에서 박사를 받았으며, Washington University in St. Louis와 Yale University에서 박사후연구원으로 연구한 뒤 2018년 고려대학교 생명과학부에 부교수로 부임했고 2022년 9월부터 교수로 재직하고 있습니다.",
+    "philosophy": "[TODO: PI의 연구 철학 및 멘토링 문구를 추가해 주세요. 공식 교수소개 페이지에는 별도로 제공되지 않습니다.]",
+    "portrait": "/faculty/eun-jin-lee.jpg",
+    "cvUrl": "",
+    "links": {
+      "googleScholar": "",
+      "orcid": "",
+      "institutional": "https://faculty.korea.ac.kr/kufaculty/microbialgenetics/index.do"
+    }
+  },
+  "members": [
+    {
+      "id": "eunna-choi",
+      "name": "최은나",
+      "role": "연구교수",
+      "interests": "[TODO: 공식 교수소개 페이지에 연구 관심사 미기재]",
+      "photo": "/faculty/eunna-choi.jpg",
+      "email": "eunna77@korea.ac.kr",
+      "links": [],
+      "placeholder": false
+    },
+    {
+      "id": "soomin-choi",
+      "name": "최수민",
+      "role": "연구교수",
+      "interests": "[TODO: 공식 교수소개 페이지에 연구 관심사 미기재]",
+      "photo": "/faculty/soomin-choi.jpg",
+      "email": "pinkdt@korea.ac.kr",
+      "links": [],
+      "placeholder": false
+    },
+    {
+      "id": "minjung-kim",
+      "name": "김민정",
+      "role": "석박사통합과정",
+      "interests": "[TODO: 공식 교수소개 페이지에 연구 관심사 미기재]",
+      "photo": "/faculty/minjung-kim.jpg",
+      "email": "summer5060@naver.com",
+      "links": [],
+      "placeholder": false
+    },
+    {
+      "id": "kyusang-jo",
+      "name": "조규상",
+      "role": "박사과정",
+      "interests": "[TODO: 공식 교수소개 페이지에 연구 관심사 미기재]",
+      "photo": "/faculty/kyusang-jo.jpg",
+      "email": "yourbtkd@naver.com",
+      "links": [],
+      "placeholder": false
+    },
+    {
+      "id": "seoyeon-kim",
+      "name": "김서연",
+      "role": "석박사통합과정",
+      "interests": "[TODO: 공식 교수소개 페이지에 연구 관심사 미기재]",
+      "photo": "/faculty/seoyeon-kim.jpg",
+      "email": "sy6230@naver.com",
+      "links": [],
+      "placeholder": false
+    },
+    {
+      "id": "nakjoon-choi",
+      "name": "최낙준",
+      "role": "석박사통합과정",
+      "interests": "[TODO: 공식 교수소개 페이지에 연구 관심사 미기재]",
+      "photo": "/faculty/nakjoon-choi.jpg",
+      "email": "skrwns1215@naver.com",
+      "links": [],
+      "placeholder": false
+    },
+    {
+      "id": "seungwoo-baek",
+      "name": "백승우",
+      "role": "석박사통합과정",
+      "interests": "[TODO: 공식 교수소개 페이지에 연구 관심사 미기재]",
+      "photo": "/faculty/seungwoo-baek.jpg",
+      "email": "blancotiger@naver.com",
+      "links": [],
+      "placeholder": false
+    },
+    {
+      "id": "nakyung-ha",
+      "name": "하나경",
+      "role": "석박사통합과정",
+      "interests": "[TODO: 공식 교수소개 페이지에 연구 관심사 미기재]",
+      "photo": "/faculty/nakyung-ha.jpg",
+      "email": "hanaky222@korea.ac.kr",
+      "links": [],
+      "placeholder": false
+    },
+    {
+      "id": "seonggyu-kim",
+      "name": "김성규",
+      "role": "석박사통합과정",
+      "interests": "[TODO: 공식 교수소개 페이지에 연구 관심사 미기재]",
+      "photo": "/faculty/seonggyu-kim.jpg",
+      "email": "simlihac@korea.ac.kr",
+      "links": [],
+      "placeholder": false
+    },
+    {
+      "id": "minji-kim",
+      "name": "김민지",
+      "role": "석사과정",
+      "interests": "[TODO: 공식 교수소개 페이지에 연구 관심사 미기재]",
+      "photo": "/faculty/minji-kim.jpg",
+      "email": "mjkwons106@naver.com",
+      "links": [],
+      "placeholder": false
+    },
+    {
+      "id": "minji-yoon",
+      "name": "윤민지",
+      "role": "연구원",
+      "interests": "[TODO: 공식 교수소개 페이지에 연구 관심사 미기재]",
+      "photo": "/faculty/minji-yoon.jpg",
+      "email": "younji1329@naver.com",
+      "links": [],
+      "placeholder": false
+    }
+  ]
+}
+

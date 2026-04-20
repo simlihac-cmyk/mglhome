@@ -1,0 +1,30 @@
+{
+  "hero": {
+    "en": {
+      "eyebrow": "Microbial Genetics and Pathogenesis",
+      "mission": "We look closely at how bacteria read environmental cues, reorganize gene expression, and make the regulatory choices that support survival and infection. Across that landscape, RNA control, Salmonella virulence circuits, and toxin-antitoxin modules are recurring clues.",
+      "supportingText": "This site is meant to make the lab's research story easier to follow, from long-running publication themes to current projects, people, and updates."
+    },
+    "ko": {
+      "eyebrow": "미생물 유전학과 병원성 연구",
+      "mission": "우리 연구실은 세균이 주변 신호를 읽고, 유전자 발현을 다시 짜며, 결국 생존과 감염에 필요한 선택을 어떻게 내려가는지 살펴봅니다. 그 과정에서 RNA 조절, Salmonella 병원성 회로, 독소-항독소 시스템은 중요한 실마리가 됩니다.",
+      "supportingText": "연구 주제와 논문의 흐름, 구성원과 주요 소식을 조금 더 편하게 읽을 수 있도록 사이트를 정리했습니다."
+    }
+  },
+  "home": {
+    "en": {
+      "researchHighlightsTitle": "Research Highlights",
+      "featuredWorkTitle": "Selected Work",
+      "updatesTitle": "Latest Updates",
+      "galleryTitle": "Lab Gallery",
+      "featuredNote": "Featured publications are pulled from BibTeX metadata and can be replaced without editing UI components."
+    },
+    "ko": {
+      "researchHighlightsTitle": "핵심 연구 주제",
+      "featuredWorkTitle": "선정 연구",
+      "updatesTitle": "최신 소식",
+      "galleryTitle": "연구실 갤러리",
+      "featuredNote": "선정 논문은 BibTeX 메타데이터에서 불러오며, UI 수정 없이 내용만 교체할 수 있습니다."
+    }
+  }
+}

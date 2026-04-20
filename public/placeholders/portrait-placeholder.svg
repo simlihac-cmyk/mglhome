@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 800">
+  <rect width="640" height="800" rx="40" fill="#F8F9FA"/>
+  <circle cx="320" cy="250" r="110" fill="#E7EDF2"/>
+  <path d="M180 620C180 510 243 442 320 442C397 442 460 510 460 620V680H180V620Z" fill="#E7EDF2"/>
+  <rect x="74" y="86" width="492" height="628" rx="28" fill="none" stroke="#D5DDE4" stroke-width="8"/>
+  <text x="320" y="748" text-anchor="middle" font-family="Georgia, serif" font-size="34" fill="#2C3E50">Portrait Placeholder</text>
+</svg>
+

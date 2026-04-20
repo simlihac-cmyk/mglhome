@@ -1,0 +1,177 @@
+{
+  "featuredKeys": [
+    "choi2022-phou",
+    "choi2021-translation-aborting-uorf",
+    "han2020-endoribonuclease-toxins",
+    "choi2019-mgtc-phosphate-uptake",
+    "lee2013-atp-synthase",
+    "lee2012-atp-sensing-leader"
+  ],
+  "overrides": {
+    "yun2026-crispr-sorl1-zfyve19": {
+      "topics": ["bacterial-pathogenesis", "salmonella"]
+    },
+    "baek2025-t7-salmonella": {
+      "topics": ["bacterial-pathogenesis", "salmonella"]
+    },
+    "kim2025-pan-formylmethionine": {
+      "topics": []
+    },
+    "park2025-chip-mini": {
+      "topics": ["bacterial-pathogenesis", "salmonella"]
+    },
+    "baek2025-phou-phor-pas": {
+      "topics": ["bacterial-pathogenesis", "salmonella"]
+    },
+    "kim2025-set1-critical": {
+      "topics": []
+    },
+    "oh2025-simpleviz": {
+      "topics": []
+    },
+    "choi2024-shared-mdr-upec": {
+      "topics": ["bacterial-pathogenesis"]
+    },
+    "baek2024-phou-review": {
+      "topics": ["bacterial-pathogenesis", "salmonella"]
+    },
+    "lee2024-promoter-identification": {
+      "topics": ["rna-mediated-regulation", "bacterial-pathogenesis", "salmonella"]
+    },
+    "park2022-eiiantr-review": {
+      "topics": ["bacterial-pathogenesis"]
+    },
+    "ha2021-ta-review-ecoli": {
+      "topics": ["toxin-antitoxin-systems"]
+    },
+    "kim2023-clc-chloride-channels": {
+      "topics": ["bacterial-pathogenesis"]
+    },
+    "song2023-ftsh-phop": {
+      "topics": ["bacterial-pathogenesis", "salmonella"]
+    },
+    "ha2023-manganese-transporter": {
+      "topics": ["bacterial-pathogenesis", "salmonella"]
+    },
+    "song2022-lactobacillus-crispatus": {
+      "topics": ["bacterial-pathogenesis"]
+    },
+    "koo2022-acetylation-virulence": {
+      "topics": ["bacterial-pathogenesis", "salmonella"]
+    },
+    "choi2022-phou": {
+      "topics": ["bacterial-pathogenesis", "salmonella"],
+      "figure": "/placeholders/publication-salmonella.svg"
+    },
+    "lee2022-uorf-riboregulation": {
+      "topics": ["rna-mediated-regulation"]
+    },
+    "kim2021-set1-candida": {
+      "topics": []
+    },
+    "choi2021-translation-aborting-uorf": {
+      "topics": ["rna-mediated-regulation", "bacterial-pathogenesis", "salmonella"],
+      "figure": "/placeholders/publication-rna.svg"
+    },
+    "han2020-endoribonuclease-toxins": {
+      "topics": ["toxin-antitoxin-systems"],
+      "figure": "/placeholders/publication-ta.svg"
+    },
+    "yang2020-omv-flagellin": {
+      "topics": ["bacterial-pathogenesis"]
+    },
+    "jang2020-16s-drought": {
+      "topics": []
+    },
+    "lee2020-whib7-ribosome": {
+      "topics": []
+    },
+    "park2020-moonmilk": {
+      "topics": []
+    },
+    "shin2020-streptomyces-seoulensis": {
+      "topics": []
+    },
+    "han2020-type-ii-flagella": {
+      "topics": ["bacterial-pathogenesis", "salmonella"]
+    },
+    "choi2019-mgtc-phosphate-uptake": {
+      "topics": ["bacterial-pathogenesis", "salmonella"],
+      "figure": "/placeholders/publication-salmonella.svg"
+    },
+    "choi2019-efp-mgta": {
+      "topics": ["rna-mediated-regulation", "bacterial-pathogenesis", "salmonella"]
+    },
+    "yeom2018-histone-h4": {
+      "topics": []
+    },
+    "baek2018-ftsh-mgtc": {
+      "topics": ["bacterial-pathogenesis", "salmonella"]
+    },
+    "choi2017-trans-acting-leader-rna": {
+      "topics": ["rna-mediated-regulation", "bacterial-pathogenesis", "salmonella"]
+    },
+    "choi2017-efp-mg-transporter": {
+      "topics": ["rna-mediated-regulation", "bacterial-pathogenesis", "salmonella"]
+    },
+    "nam2016-trnapro-efp": {
+      "topics": ["rna-mediated-regulation", "bacterial-pathogenesis", "salmonella"]
+    },
+    "lee2015-mgtc-regulation": {
+      "topics": ["bacterial-pathogenesis", "salmonella"]
+    },
+    "choi2015-single-amino-acid-mgtc": {
+      "topics": ["bacterial-pathogenesis", "salmonella"]
+    },
+    "pontes2015-cellulose": {
+      "topics": ["bacterial-pathogenesis", "salmonella"]
+    },
+    "lee2014-trnapro-virulence-locus": {
+      "topics": ["rna-mediated-regulation", "bacterial-pathogenesis", "salmonella"]
+    },
+    "groisman2013-magnesium-transport": {
+      "topics": ["bacterial-pathogenesis"]
+    },
+    "lee2013-atp-synthase": {
+      "topics": ["bacterial-pathogenesis", "salmonella"],
+      "figure": "/placeholders/publication-salmonella.svg"
+    },
+    "kim2013-catb": {
+      "topics": []
+    },
+    "lee2012-tandem-attenuators": {
+      "topics": ["rna-mediated-regulation", "bacterial-pathogenesis", "salmonella"]
+    },
+    "lee2012-atp-sensing-leader": {
+      "topics": ["rna-mediated-regulation", "bacterial-pathogenesis", "salmonella"],
+      "figure": "/placeholders/publication-rna.svg"
+    },
+    "park2010-mrna-leader-signals": {
+      "topics": ["rna-mediated-regulation", "bacterial-pathogenesis", "salmonella"]
+    },
+    "lee2010-antisense-rna": {
+      "topics": ["rna-mediated-regulation", "bacterial-pathogenesis", "salmonella"]
+    },
+    "shin2006-positive-feedback-loop": {
+      "topics": ["bacterial-pathogenesis", "salmonella"]
+    },
+    "ahn2006-nur": {
+      "topics": []
+    },
+    "lee2005-master-regulator-sigmab": {
+      "topics": []
+    },
+    "lee2004-sigmab-anti-sigma": {
+      "topics": []
+    },
+    "lee2004-sigmab-dependent-promoters": {
+      "topics": []
+    },
+    "cho2001-sigmab-osmoprotection": {
+      "topics": []
+    },
+    "cho2000-developmentally-regulated-catalase": {
+      "topics": []
+    }
+  }
+}

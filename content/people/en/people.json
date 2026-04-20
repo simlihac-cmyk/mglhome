@@ -1,0 +1,128 @@
+{
+  "pi": {
+    "name": "Prof. Eun-Jin Lee",
+    "title": "Professor",
+    "summary": "Eun-Jin Lee is Professor in the Department of Life Sciences at Korea University. She received her B.S. and M.S. in Microbiology and her Ph.D. in Biological Sciences from Seoul National University, completed postdoctoral research at Washington University in St. Louis and Yale University, joined Korea University in 2018, and has served as Professor since September 2022.",
+    "philosophy": "[TODO: Add PI research philosophy / mentorship statement. This was not provided on the official faculty page.]",
+    "portrait": "/faculty/eun-jin-lee.jpg",
+    "cvUrl": "",
+    "links": {
+      "googleScholar": "",
+      "orcid": "",
+      "institutional": "https://faculty.korea.ac.kr/kufaculty/microbialgenetics/index.do"
+    }
+  },
+  "members": [
+    {
+      "id": "eunna-choi",
+      "name": "최은나",
+      "role": "Research Professor",
+      "interests": "[TODO: research interests not listed on official faculty page]",
+      "photo": "/faculty/eunna-choi.jpg",
+      "email": "eunna77@korea.ac.kr",
+      "links": [],
+      "placeholder": false
+    },
+    {
+      "id": "soomin-choi",
+      "name": "최수민",
+      "role": "Research Professor",
+      "interests": "[TODO: research interests not listed on official faculty page]",
+      "photo": "/faculty/soomin-choi.jpg",
+      "email": "pinkdt@korea.ac.kr",
+      "links": [],
+      "placeholder": false
+    },
+    {
+      "id": "minjung-kim",
+      "name": "김민정",
+      "role": "Integrated M.S./Ph.D. Program",
+      "interests": "[TODO: research interests not listed on official faculty page]",
+      "photo": "/faculty/minjung-kim.jpg",
+      "email": "summer5060@naver.com",
+      "links": [],
+      "placeholder": false
+    },
+    {
+      "id": "kyusang-jo",
+      "name": "조규상",
+      "role": "Ph.D. Program",
+      "interests": "[TODO: research interests not listed on official faculty page]",
+      "photo": "/faculty/kyusang-jo.jpg",
+      "email": "yourbtkd@naver.com",
+      "links": [],
+      "placeholder": false
+    },
+    {
+      "id": "seoyeon-kim",
+      "name": "김서연",
+      "role": "Integrated M.S./Ph.D. Program",
+      "interests": "[TODO: research interests not listed on official faculty page]",
+      "photo": "/faculty/seoyeon-kim.jpg",
+      "email": "sy6230@naver.com",
+      "links": [],
+      "placeholder": false
+    },
+    {
+      "id": "nakjoon-choi",
+      "name": "최낙준",
+      "role": "Integrated M.S./Ph.D. Program",
+      "interests": "[TODO: research interests not listed on official faculty page]",
+      "photo": "/faculty/nakjoon-choi.jpg",
+      "email": "skrwns1215@naver.com",
+      "links": [],
+      "placeholder": false
+    },
+    {
+      "id": "seungwoo-baek",
+      "name": "백승우",
+      "role": "Integrated M.S./Ph.D. Program",
+      "interests": "[TODO: research interests not listed on official faculty page]",
+      "photo": "/faculty/seungwoo-baek.jpg",
+      "email": "blancotiger@naver.com",
+      "links": [],
+      "placeholder": false
+    },
+    {
+      "id": "nakyung-ha",
+      "name": "하나경",
+      "role": "Integrated M.S./Ph.D. Program",
+      "interests": "[TODO: research interests not listed on official faculty page]",
+      "photo": "/faculty/nakyung-ha.jpg",
+      "email": "hanaky222@korea.ac.kr",
+      "links": [],
+      "placeholder": false
+    },
+    {
+      "id": "seonggyu-kim",
+      "name": "김성규",
+      "role": "Integrated M.S./Ph.D. Program",
+      "interests": "[TODO: research interests not listed on official faculty page]",
+      "photo": "/faculty/seonggyu-kim.jpg",
+      "email": "simlihac@korea.ac.kr",
+      "links": [],
+      "placeholder": false
+    },
+    {
+      "id": "minji-kim",
+      "name": "김민지",
+      "role": "M.S. Program",
+      "interests": "[TODO: research interests not listed on official faculty page]",
+      "photo": "/faculty/minji-kim.jpg",
+      "email": "mjkwons106@naver.com",
+      "links": [],
+      "placeholder": false
+    },
+    {
+      "id": "minji-yoon",
+      "name": "윤민지",
+      "role": "Researcher",
+      "interests": "[TODO: research interests not listed on official faculty page]",
+      "photo": "/faculty/minji-yoon.jpg",
+      "email": "younji1329@naver.com",
+      "links": [],
+      "placeholder": false
+    }
+  ]
+}
+

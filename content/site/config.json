@@ -1,0 +1,44 @@
+{
+  "lab": {
+    "shortName": "MGL",
+    "name": {
+      "en": "Laboratory of Microbial Genetics and Pathogenesis",
+      "ko": "미생물유전학 연구실"
+    },
+    "tagline": {
+      "en": "Decoding the Genetic Language of Bacterial Pathogenesis",
+      "ko": "세균 병원성의 유전 언어를 해독합니다"
+    },
+    "affiliation": {
+      "en": "Department of Life Sciences, Korea University",
+      "ko": "고려대학교 생명과학부"
+    },
+    "pi": {
+      "en": "Professor Eun-Jin Lee",
+      "ko": "이은진 교수"
+    },
+    "siteUrl": "https://example.com",
+    "contact": {
+      "email": "eunjinlee@korea.ac.kr",
+      "phone": "+82-2-3290-3411",
+      "fax": "[TODO: fax number not listed on official faculty page]",
+      "address": {
+        "en": "Hana Science Hall #417, Department of Life Sciences, Korea University, Seoul 02481, South Korea",
+        "ko": "고려대학교 생명과학부, Hana Science Hall #417, 서울 02481, 대한민국"
+      },
+      "building": {
+        "en": "Hana Science Hall #417",
+        "ko": "Hana Science Hall #417"
+      },
+      "mapUrl": ""
+    },
+    "links": {
+      "googleScholar": "",
+      "orcid": "",
+      "institutional": "https://faculty.korea.ac.kr/kufaculty/microbialgenetics/index.do",
+      "github": "",
+      "youtube": ""
+    }
+  }
+}
+

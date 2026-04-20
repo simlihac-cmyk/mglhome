@@ -1,0 +1,47 @@
+{
+  "groups": [
+    {
+      "id": "doctoral-graduates",
+      "label": "Ph.D. Graduates",
+      "items": [
+        {
+          "name": "한윤탁",
+          "outcome": "Ph.D. Graduate",
+          "year": "[Not listed on official faculty page]",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "masters-graduates",
+      "label": "M.S. Graduates",
+      "items": [
+        {
+          "name": "송형근",
+          "outcome": "M.S. Graduate",
+          "year": "[Not listed on official faculty page]",
+          "placeholder": false
+        },
+        {
+          "name": "안아림",
+          "outcome": "M.S. Graduate",
+          "year": "[Not listed on official faculty page]",
+          "placeholder": false
+        },
+        {
+          "name": "정경화",
+          "outcome": "M.S. Graduate",
+          "year": "[Not listed on official faculty page]",
+          "placeholder": false
+        },
+        {
+          "name": "장석원",
+          "outcome": "M.S. Graduate",
+          "year": "[Not listed on official faculty page]",
+          "placeholder": false
+        }
+      ]
+    }
+  ]
+}
+

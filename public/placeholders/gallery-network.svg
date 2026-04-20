@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+  <rect width="1200" height="900" fill="#F8F9FA"/>
+  <g stroke="#2C3E50" stroke-width="6" opacity=".22">
+    <path d="M190 270L430 180L700 312L936 220" />
+    <path d="M238 600L430 180" />
+    <path d="M238 600L700 312" />
+    <path d="M700 312L926 634" />
+    <path d="M430 180L926 634" />
+  </g>
+  <g>
+    <circle cx="190" cy="270" r="34" fill="#A41034"/>
+    <circle cx="430" cy="180" r="28" fill="#2C3E50"/>
+    <circle cx="700" cy="312" r="42" fill="#A41034"/>
+    <circle cx="936" cy="220" r="34" fill="#2C3E50"/>
+    <circle cx="238" cy="600" r="30" fill="#2C3E50"/>
+    <circle cx="926" cy="634" r="36" fill="#A41034"/>
+  </g>
+  <text x="600" y="804" text-anchor="middle" font-family="Georgia, serif" font-size="44" fill="#2C3E50">Research Diagram Placeholder</text>
+</svg>
+

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420">
+  <rect width="640" height="420" rx="28" fill="#F8F9FA"/>
+  <path d="M126 198C126 154 166 120 216 120H428C488 120 534 164 534 220C534 276 488 320 428 320H216C166 320 126 286 126 242" fill="none" stroke="#2C3E50" stroke-width="14"/>
+  <path d="M164 220H490" stroke="#A41034" stroke-width="8" stroke-linecap="round" opacity=".65"/>
+  <circle cx="224" cy="220" r="18" fill="#A41034"/>
+  <circle cx="418" cy="220" r="18" fill="#2C3E50"/>
+  <text x="320" y="374" text-anchor="middle" font-family="Georgia, serif" font-size="28" fill="#2C3E50">Salmonella Placeholder Figure</text>
+</svg>
+
